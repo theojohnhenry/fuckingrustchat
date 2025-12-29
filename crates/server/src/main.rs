@@ -12,7 +12,7 @@ enum ConnectionState {
 ///bind a listening socket
 ///accept incoming connections
 ///spawn a handler per connection
-///main should NOT:
+///main should not:
 ///parse messages
 ///track join state
 ///enforce protocol rules
